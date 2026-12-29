@@ -6,3 +6,4 @@ Release/
 *.chm
 *.user
 
+.DS_Store

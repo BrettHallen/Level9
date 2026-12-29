@@ -3524,6 +3524,12 @@ void show_picture(int pic)
 		return;
 	}
 
+#ifdef PICTURE_FILES
+	/* The interface shows a ready-made picture instead of a line-drawn one */
+	os_show_picture(pic);
+	return;
+#endif
+
 	if (picturedata)
 	{
 		/* Some games don't call the screen() opcode before drawing
